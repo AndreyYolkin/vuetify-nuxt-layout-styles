@@ -2,7 +2,6 @@
   "name": "vuetify-nuxt-layout-styles",
   "type": "module",
   "private": true,
-  "packageManager": "pnpm@11.8.0",
   "scripts": {
     "dev": "nuxt dev",
     "build": "nuxt build",

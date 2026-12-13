@@ -24,9 +24,9 @@ Theme colours still work. Vuetify builds them at runtime from `vuetifyOptions.th
 ## Try it
 
 ```sh
-pnpm install
-pnpm build
-pnpm preview
+npm install
+npm run build
+npm run preview
 ```
 
 Open `/` (no Vuetify CSS) and `/vuetify` (Vuetify CSS and theme colours).

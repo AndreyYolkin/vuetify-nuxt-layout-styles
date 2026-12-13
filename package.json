@@ -12,6 +12,6 @@
     "nuxt": "^4.7.1",
     "vue": "^3.5.0",
     "vuetify": "^4.4.0",
-    "vuetify-nuxt-module": "^1.0.0-rc.8"
+    "vuetify-nuxt-module": "^1.0.0-rc.9"
   }
 }

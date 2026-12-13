@@ -3,8 +3,9 @@ export default defineNuxtConfig({
   compatibilityDate: '2026-12-01',
   vuetify: {
     moduleOptions: {
-      // Don't add Vuetify's CSS to every page: `app/layouts/vuetify.vue` imports it.
-      styles: 'none',
+      // Don't add Vuetify's global styles to every page:
+      // `app/layouts/vuetify.vue` imports them.
+      styles: { global: false },
     },
     vuetifyOptions: {
       // No icon font, so plain pages load no Vuetify-related CSS at all.

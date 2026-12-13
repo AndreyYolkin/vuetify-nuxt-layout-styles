@@ -1,7 +1,8 @@
 <script setup lang="ts">
-// Vuetify's precompiled CSS (every component, ~600 KB). It is imported here,
-// so only pages with `layout: 'vuetify'` load it.
-import 'vuetify/dist/vuetify.css'
+// Vuetify's global styles (reset, typography, utility and colour classes).
+// They are imported here, so only pages with `layout: 'vuetify'` load them.
+// Component styles are added for the components these pages use.
+import 'vuetify/styles'
 </script>
 
 <template>
